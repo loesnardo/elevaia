@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Usuário de Teste",
+      "email": "teste@email.com",
+      "password_hash": "senha_super_segura_hash"
+    },
+    {
+      "id": "2",
+      "name": "Bob Marley",
+      "email": "bobmarley@email.com",
+      "password_hash": "1234"
+    }
+  ]
+}

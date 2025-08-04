@@ -1,0 +1,221 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System for Educational Platform - SimuladoIA 
+All colors MUST be HSL for perfect theming */
+
+@layer base {
+  :root {
+    /* Eleva.ai Design System - Light Mode */
+    --background: 220 14% 97%; /* #F9FAFB */
+    --foreground: 220 15% 15%; /* #111827 */
+    --surface: 0 0% 100%; /* #FFFFFF */
+    --text-primary: 220 15% 15%; /* #111827 */
+    --text-secondary: 220 10% 35%; /* #4B5563 */
+    --accent-primary: 142 69% 58%; /* #22C55E */
+    --border: 220 13% 91%; /* #E5E7EB */
+
+    /* Card system - elevated and clean */
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    /* Popover components */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    /* Primary - Education Blue (trust and knowledge) */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 217 91% 70%;
+    
+    /* Secondary - Success Green (achievement) */
+    --secondary: 142 76% 55%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Muted - Subtle grays */
+    --muted: 220 13% 95%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Accent - Warm highlight */
+    --accent: 48 96% 65%;
+    --accent-foreground: 220 15% 15%;
+
+    /* Destructive - Clear error state */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --input: 220 13% 91%;
+    --ring: 217 91% 60%;
+    
+    /* Connecting lines - darker for better visibility in light theme */
+    --connection-line: 220 13% 70%;
+
+    /* Educational gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(142 76% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 55%), hsl(142 76% 65%));
+    --gradient-warning: linear-gradient(135deg, hsl(48 96% 65%), hsl(48 96% 75%));
+    --gradient-hero: linear-gradient(135deg, hsl(217 91% 60%) 0%, hsl(217 91% 70%) 50%, hsl(142 76% 55%) 100%);
+    
+    /* Shadows for depth */
+    --shadow-sm: 0 1px 3px 0 hsl(217 91% 60% / 0.1);
+    --shadow-md: 0 4px 12px 0 hsl(217 91% 60% / 0.15);
+    --shadow-lg: 0 8px 25px 0 hsl(217 91% 60% / 0.2);
+    --shadow-glow: 0 0 40px hsl(217 91% 70% / 0.3);
+
+    /* Animation variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Eleva.ai Design System - Dark Mode */
+    --background: 220 15% 8%; /* #111827 */
+    --foreground: 220 14% 97%; /* #F9FAFB */
+    --surface: 220 10% 15%; /* #1F2937 */
+    --text-primary: 220 14% 97%; /* #F9FAFB */
+    --text-secondary: 220 10% 65%; /* #9CA3AF */
+    --accent-primary: 142 69% 58%; /* #22C55E */
+    --border: 220 10% 23%; /* #374151 */
+
+    --card: 220 10% 15%;
+    --card-foreground: 220 14% 97%;
+
+    --popover: 220 10% 15%;
+    --popover-foreground: 220 14% 97%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    
+    /* Connecting lines - lighter for dark theme */
+    --connection-line: 220 10% 35%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+@layer components {
+  /* Educational Component Utilities */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .shadow-educational {
+    box-shadow: var(--shadow-md);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .glass-card {
+    @apply backdrop-blur-sm bg-white/80 border border-white/20;
+    box-shadow: var(--shadow-md);
+  }
+  
+  .celebration-bounce {
+    animation: celebration 0.6s var(--transition-bounce);
+  }
+  
+  .progress-pulse {
+    animation: progress-glow 2s ease-in-out infinite;
+  }
+  
+  /* Educational Icons */
+  .subject-icon {
+    @apply w-8 h-8 rounded-lg flex items-center justify-center text-white font-bold text-sm;
+  }
+  
+  .subject-math { @apply bg-gradient-to-br from-blue-500 to-blue-600; }
+  .subject-portuguese { @apply bg-gradient-to-br from-red-500 to-red-600; }
+  .subject-history { @apply bg-gradient-to-br from-amber-500 to-amber-600; }
+  .subject-geography { @apply bg-gradient-to-br from-green-500 to-green-600; }
+  .subject-science { @apply bg-gradient-to-br from-purple-500 to-purple-600; }
+  .subject-law { @apply bg-gradient-to-br from-gray-600 to-gray-700; }
+}
+
+@layer utilities {
+  /* Animation Keyframes */
+  @keyframes celebration {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    25% { transform: scale(1.1) rotate(3deg); }
+    75% { transform: scale(1.05) rotate(-3deg); }
+  }
+  
+  @keyframes progress-glow {
+    0%, 100% { 
+      box-shadow: 0 0 5px hsl(var(--primary) / 0.3);
+    }
+    50% { 
+      box-shadow: 0 0 20px hsl(var(--primary) / 0.6);
+    }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+}
